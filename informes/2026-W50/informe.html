@@ -1,0 +1,994 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Propagación 2026-W50</title><style>
+    body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:860px;margin:0 auto;
+         padding:16px;line-height:1.55;color:#0b0b0b;background:#fcfcfb}
+    img{max-width:100%;height:auto}
+    table{border-collapse:collapse;display:block;overflow-x:auto;font-variant-numeric:tabular-nums}
+    th,td{border-bottom:1px solid #e1e0d9;padding:4px 8px;text-align:left;white-space:nowrap}
+    blockquote{border-left:3px solid #2a78d6;margin:0;padding:0 12px;color:#52514e}
+    </style></head><body><h1>Propagación HF/VHF desde Vigo · semana 2026-W50</h1>
+<p><strong>EA1RKV · Unión de Radioaficionados de Vigo-Val Miñor</strong> · estación de referencia
+Vigo (IN52PE) · semana analizada: 30 de noviembre de 2026 – 6 de diciembre de 2026 ·
+previsión: lun 7/12 – dom 13/12</p>
+<blockquote>
+<p>Este informe combina <strong>lo que dice la teoría</strong> (índices solares, predicciones) con <strong>lo que pasó
+de verdad</strong> (spots reales desde Galicia). Todas las horas en UTC salvo que se indique lo contrario.</p>
+</blockquote>
+<h2>1. El Sol y el campo geomagnético</h2>
+<ul>
+<li><strong>Flujo solar (SFI):</strong> media <strong>121</strong>, máximo 137, mínimo 102 ·
+  tendencia frente a la semana anterior: <strong>al alza (+31 %)</strong> (media previa 92).</li>
+<li><strong>SSN efectivo aproximado:</strong> ≈ <strong>65</strong> (SSN ≈ 1,14·SFI − 73,2) · número de manchas observado (media): 68.</li>
+<li><strong>Campo geomagnético:</strong> 🟢 <strong>tranquilo</strong> · Kp máximo <strong>3,33</strong> · Ap medio <strong>7</strong> (máx. 12).</li>
+<li><strong>Fulguraciones:</strong> 0 de clase X y 2 de clase M — la mayor, <strong>M1.1</strong> (mié 2/12 15:08 UTC). Una fulguración fuerte en el lado diurno puede provocar un <em>apagón de radio</em> (absorción en la capa D) durante minutos u horas.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Día</th>
+<th style="text-align: right;">SFI</th>
+<th style="text-align: right;">Manchas</th>
+<th style="text-align: right;">Ap</th>
+<th style="text-align: right;">Kp máx.</th>
+<th style="text-align: center;"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lun 30/11</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2,00</td>
+<td style="text-align: center;">🟢</td>
+</tr>
+<tr>
+<td>mar 1/12</td>
+<td style="text-align: right;">108</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1,67</td>
+<td style="text-align: center;">🟢</td>
+</tr>
+<tr>
+<td>mié 2/12</td>
+<td style="text-align: right;">114</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2,00</td>
+<td style="text-align: center;">🟢</td>
+</tr>
+<tr>
+<td>jue 3/12</td>
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2,33</td>
+<td style="text-align: center;">🟢</td>
+</tr>
+<tr>
+<td>vie 4/12</td>
+<td style="text-align: right;">122</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">3,33</td>
+<td style="text-align: center;">🟢</td>
+</tr>
+<tr>
+<td>sáb 5/12</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">3,33</td>
+<td style="text-align: center;">🟢</td>
+</tr>
+<tr>
+<td>dom 6/12</td>
+<td style="text-align: right;">136</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">3,00</td>
+<td style="text-align: center;">🟢</td>
+</tr>
+</tbody>
+</table>
+<p><em>Semáforo Kp: 🟢 ≤ 3 tranquilo · 🟡 4 inquieto · 🔴 ≥ 5 tormenta.</em></p>
+<p><img alt="La semana del Sol: rayos X, SFI y Kp" src="semana_solar.png" /></p>
+<p><em>Cómo leerla, de arriba abajo. <strong>Rayos X:</strong> cada pico es una fulguración; si entra en la franja
+rosa (clases M y X), en la cara iluminada de la Tierra la capa D absorbe la HF durante minutos u
+horas (el famoso «apagón de radio»). Los huecos de la línea son cortes de datos: cerca de los
+equinoccios el satélite pasa cada día un rato por la sombra de la Tierra. <strong>SFI:</strong> cuanto más alto, más arriba llega la MUF.
+<strong>Kp:</strong> agitación del campo magnético cada 3 horas; las barras rojas son tormenta.</em></p>
+<p><img alt="Flujo solar de los últimos 12 meses y previsión" src="sfi_12meses.png" /></p>
+<p><em>Estamos en la fase descendente del ciclo 25: el SFI baja poco a poco, con altibajos de ~27 días
+(la rotación del Sol). La línea discontinua naranja marca la tendencia del último año; a la
+derecha, en violeta, la previsión mensual de NOAA con su rango de incertidumbre (zona sombreada).</em></p>
+<h3>¿Qué viene? Previsión de la actividad solar</h3>
+<p><strong>Próximos 3 días</strong> (NOAA, la previsión más fiable; emitida el lun 7/12 12:30 UTC):</p>
+<table>
+<thead>
+<tr>
+<th>Día</th>
+<th style="text-align: right;">Kp máx. previsto</th>
+<th style="text-align: center;"></th>
+<th style="text-align: right;">Prob. apagón de radio R1–R2</th>
+<th style="text-align: right;">Prob. apagón fuerte (R3+)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lun 7/12</td>
+<td style="text-align: right;">3,00</td>
+<td style="text-align: center;">🟢</td>
+<td style="text-align: right;">15 %</td>
+<td style="text-align: right;">1 %</td>
+</tr>
+<tr>
+<td>mar 8/12</td>
+<td style="text-align: right;">2,67</td>
+<td style="text-align: center;">🟢</td>
+<td style="text-align: right;">15 %</td>
+<td style="text-align: right;">1 %</td>
+</tr>
+<tr>
+<td>mié 9/12</td>
+<td style="text-align: right;">3,67</td>
+<td style="text-align: center;">🟢</td>
+<td style="text-align: right;">15 %</td>
+<td style="text-align: right;">1 %</td>
+</tr>
+</tbody>
+</table>
+<p><em>R1–R2 = fulguración M (apagón menor o moderado en la cara diurna); R3+ = fulguración X.</em></p>
+<p><strong>Esta semana:</strong> SFI entre 120 y 135, Ap máximo 12 y
+Kp máximo 4 (🟡 inquieto); días con Kp ≥ 4 previstos:
+mié 9/12, dom 13/12.</p>
+<p><img alt="Previsión de NOAA a 27 días" src="prevision_27dias.png" /></p>
+<p><strong>Hasta el sáb 2/1:</strong> SFI entre 110 y 135; posible
+agitación geomagnética (Kp ≥ 4) el mié 9/12, dom 13/12, vie 25/12, sáb 26/12.
+<em>Esta previsión se basa en que el Sol gira sobre sí mismo cada ~27 días: las regiones activas y
+los agujeros coronales que vimos hace una rotación suelen «volver a asomarse». Por eso acierta
+bastante con las tendencias, pero no puede anticipar una fulguración concreta.</em></p>
+<p><strong>A largo plazo:</strong> NOAA prevé para mayo de 2027 un SFI medio mensual de
+<strong>116</strong> (entre 103 y 127). Es decir, el ciclo 25 sigue
+bajando: poco a poco, 10 m y 12 m abrirán menos días. De momento el Sol va según lo previsto: la media de los últimos 27 días
+(111) está dentro del rango esperado para este mes.</p>
+<h2>2. Lo que pasó de verdad desde Galicia</h2>
+<p>Esta semana se registraron <strong>361 243 spots</strong>: 296 091 de WSPR con una
+estación gallega en un extremo (7 estaciones en las cuadrículas IN52/IN53) y
+65 152 de la Reverse Beacon Network en CW/RTTY con una estación del <strong>distrito EA1</strong> (el RBN
+no da locator, así que no podemos separar Galicia de Asturias, Cantabria y Castilla y León).
+Las bandas con más actividad fueron <strong>40m</strong> (119 720), <strong>20m</strong> (70 675), <strong>80m</strong> (53 244), <strong>30m</strong> (36 580), y la hora más movida, las <strong>07 UTC</strong>.</p>
+<p><img alt="Mapa de calor de spots por hora UTC y banda" src="heatmap_hora_banda.png" /></p>
+<p><em>Cómo leerlo: cada casilla es una hora UTC en una banda; cuanto más oscura, más spots. Fíjate en
+cómo las bandas altas (10–15 m) se «encienden» con el Sol y las bajas (40–80 m) de noche.</em></p>
+<p><em>La línea naranja es la <strong>MUF(3000)F2 medida</strong> por las ionosondas: por debajo de ella, la teoría dice
+que la banda abre para un salto de 3 000 km. Si los spots siguen la línea, teoría y realidad coinciden.</em></p>
+<h3>DX de la semana por banda</h3>
+<table>
+<thead>
+<tr>
+<th>Banda</th>
+<th style="text-align: right;">Distancia</th>
+<th>Estación gallega (WSPR)</th>
+<th>Corresponsal</th>
+<th>Locator</th>
+<th>Continente</th>
+<th>Cuándo</th>
+<th style="text-align: right;">SNR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>160m</td>
+<td style="text-align: right;">5 280 km</td>
+<td>EB1A</td>
+<td>KH2R (oyó a Galicia)</td>
+<td>FN21us</td>
+<td>Norteamérica</td>
+<td>lun 30/11 22:30 UTC</td>
+<td style="text-align: right;">-26 dB</td>
+</tr>
+<tr>
+<td>80m</td>
+<td style="text-align: right;">18 000 km</td>
+<td>EB1A</td>
+<td>VK7JJ (oyó a Galicia)</td>
+<td>QE38lr</td>
+<td>Oceanía</td>
+<td>lun 30/11 08:18 UTC</td>
+<td style="text-align: right;">-26 dB</td>
+</tr>
+<tr>
+<td>60m</td>
+<td style="text-align: right;">19 820 km</td>
+<td>EB1A</td>
+<td>ZL2005SWL (oyó a Galicia)</td>
+<td>RE68mx</td>
+<td>Oceanía</td>
+<td>lun 30/11 08:08 UTC</td>
+<td style="text-align: right;">-29 dB</td>
+</tr>
+<tr>
+<td>40m</td>
+<td style="text-align: right;">19 869 km</td>
+<td>EB1A</td>
+<td>ZL3RCK (oyó a Galicia)</td>
+<td>RE66ft</td>
+<td>Oceanía</td>
+<td>mar 1/12 05:24 UTC</td>
+<td style="text-align: right;">-23 dB</td>
+</tr>
+<tr>
+<td>30m</td>
+<td style="text-align: right;">19 820 km</td>
+<td>EB1A</td>
+<td>ZL2005SWL (oyó a Galicia)</td>
+<td>RE68mx</td>
+<td>Oceanía</td>
+<td>sáb 5/12 17:10 UTC</td>
+<td style="text-align: right;">-26 dB</td>
+</tr>
+<tr>
+<td>20m</td>
+<td style="text-align: right;">19 828 km</td>
+<td>EB1A</td>
+<td>ZL3TKI (oyó a Galicia)</td>
+<td>RE66hk</td>
+<td>Oceanía</td>
+<td>lun 30/11 10:20 UTC</td>
+<td style="text-align: right;">-27 dB</td>
+</tr>
+<tr>
+<td>17m</td>
+<td style="text-align: right;">18 000 km</td>
+<td>EB1A</td>
+<td>VK7JJ (oyó a Galicia)</td>
+<td>QE38lr</td>
+<td>Oceanía</td>
+<td>mar 1/12 14:28 UTC</td>
+<td style="text-align: right;">-17 dB</td>
+</tr>
+<tr>
+<td>15m</td>
+<td style="text-align: right;">19 820 km</td>
+<td>EB1A</td>
+<td>ZL2005SWL (oyó a Galicia)</td>
+<td>RE68mx</td>
+<td>Oceanía</td>
+<td>sáb 5/12 08:08 UTC</td>
+<td style="text-align: right;">-19 dB</td>
+</tr>
+</tbody>
+</table>
+<p><em>Distancias de círculo máximo medidas desde IN52PE (WSPR).</em></p>
+<h3>Rutas por continente</h3>
+<p>Spots de WSPR (Galicia) y RBN (distrito EA1) juntos, por continente del corresponsal:</p>
+<table>
+<thead>
+<tr>
+<th>Continente</th>
+<th style="text-align: right;">Spots</th>
+<th style="text-align: right;">160m</th>
+<th style="text-align: right;">80m</th>
+<th style="text-align: right;">60m</th>
+<th style="text-align: right;">40m</th>
+<th style="text-align: right;">30m</th>
+<th style="text-align: right;">20m</th>
+<th style="text-align: right;">17m</th>
+<th style="text-align: right;">15m</th>
+<th style="text-align: right;">12m</th>
+<th style="text-align: right;">10m</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Europa</td>
+<td style="text-align: right;"><strong>305 250</strong></td>
+<td style="text-align: right;">16244</td>
+<td style="text-align: right;">48888</td>
+<td style="text-align: right;">27458</td>
+<td style="text-align: right;">104445</td>
+<td style="text-align: right;">32974</td>
+<td style="text-align: right;">55157</td>
+<td style="text-align: right;">13468</td>
+<td style="text-align: right;">6069</td>
+<td style="text-align: right;">155</td>
+<td style="text-align: right;">387</td>
+</tr>
+<tr>
+<td>Norteamérica</td>
+<td style="text-align: right;"><strong>42 866</strong></td>
+<td style="text-align: right;">1063</td>
+<td style="text-align: right;">3447</td>
+<td style="text-align: right;">5808</td>
+<td style="text-align: right;">12471</td>
+<td style="text-align: right;">1748</td>
+<td style="text-align: right;">11724</td>
+<td style="text-align: right;">2145</td>
+<td style="text-align: right;">3367</td>
+<td style="text-align: right;">115</td>
+<td style="text-align: right;">978</td>
+</tr>
+<tr>
+<td>África</td>
+<td style="text-align: right;"><strong>7 455</strong></td>
+<td style="text-align: right;">578</td>
+<td style="text-align: right;">856</td>
+<td style="text-align: right;">800</td>
+<td style="text-align: right;">1583</td>
+<td style="text-align: right;">1022</td>
+<td style="text-align: right;">1363</td>
+<td style="text-align: right;">657</td>
+<td style="text-align: right;">464</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">109</td>
+</tr>
+<tr>
+<td>Oceanía</td>
+<td style="text-align: right;"><strong>3 488</strong></td>
+<td style="text-align: right;">·</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">666</td>
+<td style="text-align: right;">706</td>
+<td style="text-align: right;">1777</td>
+<td style="text-align: right;">178</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Asia</td>
+<td style="text-align: right;"><strong>1 432</strong></td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">·</td>
+<td style="text-align: right;">360</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">473</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">340</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">52</td>
+</tr>
+<tr>
+<td>Sudamérica</td>
+<td style="text-align: right;"><strong>709</strong></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">·</td>
+<td style="text-align: right;">·</td>
+<td style="text-align: right;">191</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">181</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">185</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">68</td>
+</tr>
+<tr>
+<td>Antártida</td>
+<td style="text-align: right;"><strong>43</strong></td>
+<td style="text-align: right;">·</td>
+<td style="text-align: right;">·</td>
+<td style="text-align: right;">·</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">·</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">·</td>
+<td style="text-align: right;">·</td>
+<td style="text-align: right;">·</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Rutas desde Vigo por rumbo y distancia" src="rutas_continentes.png" /></p>
+<p><em>Mapa centrado en Vigo: el ángulo es el rumbo al que apuntaría tu antena y la distancia al centro,
+los kilómetros. Solo WSPR, porque el RBN no da locator: cada punto es un locator distinto
+(1 435 en total) y la cifra entre paréntesis es cuántos hay de cada continente. Por eso no
+coincide con los spots de la tabla, que suman todos los spots de WSPR y RBN.</em></p>
+<h3>La ionosfera medida</h3>
+<p>Datos de las digisondas de <strong>Roquetes (Ebro)</strong> (40,8° N), <strong>Dourbes</strong> (50,1° N).
+Solo usamos ionogramas con confianza de autoescalado ≥ 70 % y descartamos los valores
+que se salen de lo que marcan sus vecinos (los errores típicos del escalado automático).</p>
+<h4>¿Hubo esporádica E esta semana?</h4>
+<p>No: la foEs no pasó de 5,3 MHz en Roquetes (Ebro), 4,7 MHz en Dourbes.
+Hace falta más de ~5,6 MHz para 10 m y más de ~10 MHz para 6 m. La esporádica E es sobre todo cosa de
+mayo a agosto (y un repunte menor en diciembre).</p>
+<h4>Teoría frente a realidad</h4>
+<p>Comparamos, hora a hora, lo que dice la MUF(3000) medida con lo que se oyó de verdad a 2 000–4 000 km
+(un salto de F2) en 20m, 17m, 15m. <strong>Coinciden en el 88 %</strong> de las
+72 casillas hora × banda. En 1 la MUF decía «abierta» pero
+no hubo spots (poca actividad WSPR en esa banda y hora, o absorción). En 8
+hubo spots aunque la MUF típica no llegaba, sobre todo en 20m y 17m: días mejores
+que la mediana o esporádica E. La línea naranja del mapa de calor muestra lo mismo de un vistazo.</p>
+<h4>Notas curiosas (Roquetes (Ebro))</h4>
+<ul>
+<li>La capa F2 tuvo su pico a <strong>226 km</strong> de altura a mediodía y a 327 km de noche.</li>
+<li>La capa F1 apareció de día, con foF1 de hasta 5,3 MHz (14:15 UTC).</li>
+<li><strong>Spread-F:</strong> se vio en 6 noche(s) (11 h en total). Son irregularidades de la capa F que en la radio se notan como <em>flutter</em> y ecos, sobre todo en 40–80 m de madrugada.</li>
+</ul>
+<h2>3. Previsión para la semana (lun 7/12 – dom 13/12)</h2>
+<h3>DX: fiabilidad prevista (VOACAP)</h3>
+<p><strong>En FT8</strong> (el modo más usado, y el más parecido a los spots WSPR/RBN de la sección 2): bandas con
+fiabilidad media ≥ 50 % por franja horaria (UTC), la mejor primero. En cursiva, la mejor banda
+cuando ninguna llega al 50 % (apertura posible pero poco fiable):</p>
+<table>
+<thead>
+<tr>
+<th>Destino</th>
+<th style="text-align: right;">km</th>
+<th style="text-align: right;">Rumbo</th>
+<th>00–04</th>
+<th>04–08</th>
+<th>08–12</th>
+<th>12–16</th>
+<th>16–20</th>
+<th>20–24</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Norteamérica este (Nueva York)</td>
+<td style="text-align: right;">5 307</td>
+<td style="text-align: right;">291°</td>
+<td>80m, 40m, 30m</td>
+<td>40m, 80m, 30m</td>
+<td>40m, 30m, 80m</td>
+<td>20m, 17m, 15m</td>
+<td>20m, 17m, 30m</td>
+<td>40m, 30m, 80m</td>
+</tr>
+<tr>
+<td>Caribe (Santo Domingo)</td>
+<td style="text-align: right;">6 288</td>
+<td style="text-align: right;">265°</td>
+<td>40m, 80m, 30m</td>
+<td>40m, 80m, 30m</td>
+<td>30m, 40m</td>
+<td>17m, 15m, 12m</td>
+<td>17m, 20m, 15m</td>
+<td>40m, 30m, 20m</td>
+</tr>
+<tr>
+<td>Sudamérica (Buenos Aires)</td>
+<td style="text-align: right;">9 922</td>
+<td style="text-align: right;">219°</td>
+<td>20m, 30m, 17m</td>
+<td>30m, 40m</td>
+<td>17m, 20m, 15m</td>
+<td>15m, 12m</td>
+<td>12m, 15m, 10m</td>
+<td>17m, 20m, 15m</td>
+</tr>
+<tr>
+<td>Japón (Tokio)</td>
+<td style="text-align: right;">10 780</td>
+<td style="text-align: right;">25°</td>
+<td><em>30m (37 %)</em></td>
+<td><em>30m (22 %)</em></td>
+<td><em>20m (41 %)</em></td>
+<td><em>30m (45 %)</em></td>
+<td>30m</td>
+<td>30m, 40m</td>
+</tr>
+<tr>
+<td>Oceanía (Sídney)</td>
+<td style="text-align: right;">18 035</td>
+<td style="text-align: right;">69°</td>
+<td>—</td>
+<td>—</td>
+<td>12m, 10m</td>
+<td>12m, 10m, 15m</td>
+<td><em>20m (46 %)</em></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Sudáfrica (Johannesburgo)</td>
+<td style="text-align: right;">8 489</td>
+<td style="text-align: right;">146°</td>
+<td>20m, 30m, 17m</td>
+<td><em>20m (36 %)</em></td>
+<td>12m, 15m</td>
+<td>12m, 10m, 15m</td>
+<td>15m, 12m, 17m</td>
+<td>20m, 17m, 30m</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Fiabilidad VOACAP por destino, banda y hora" src="voacap_fiabilidad.png" /></p>
+<p><strong>En CW</strong> (a oído hace falta unos 14 dB más de señal que en FT8, así que se abren menos bandas):</p>
+<table>
+<thead>
+<tr>
+<th>Destino</th>
+<th>00–04</th>
+<th>04–08</th>
+<th>08–12</th>
+<th>12–16</th>
+<th>16–20</th>
+<th>20–24</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Norteamérica este (Nueva York)</td>
+<td>40m, 80m, 30m</td>
+<td>40m, 80m</td>
+<td>40m, 30m</td>
+<td>20m, 15m, 17m</td>
+<td>20m, 17m, 30m</td>
+<td>40m, 30m</td>
+</tr>
+<tr>
+<td>Caribe (Santo Domingo)</td>
+<td>40m</td>
+<td>40m</td>
+<td>30m</td>
+<td>15m, 17m</td>
+<td>17m, 20m</td>
+<td>30m, 40m</td>
+</tr>
+<tr>
+<td>Sudamérica (Buenos Aires)</td>
+<td>20m</td>
+<td><em>30m (50 %)</em></td>
+<td><em>17m (45 %)</em></td>
+<td>15m</td>
+<td>12m, 10m</td>
+<td>17m, 15m</td>
+</tr>
+<tr>
+<td>Japón (Tokio)</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><em>30m (39 %)</em></td>
+<td><em>30m (25 %)</em></td>
+</tr>
+<tr>
+<td>Oceanía (Sídney)</td>
+<td>—</td>
+<td>—</td>
+<td><em>10m (26 %)</em></td>
+<td><em>12m (36 %)</em></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Sudáfrica (Johannesburgo)</td>
+<td>20m</td>
+<td>—</td>
+<td><em>12m (34 %)</em></td>
+<td>12m, 10m</td>
+<td>12m, 15m, 10m</td>
+<td>17m, 15m, 20m</td>
+</tr>
+</tbody>
+</table>
+<p><em>Supuestos: 100 W, dipolos de media onda a media longitud de onda de altura en los dos extremos,
+ángulo de salida mínimo de 3° y ruido residencial. SSN usado: <strong>73</strong> (SSN efectivo del SFI previsto (129)).
+En SSB hacen falta ~30 dB más que en FT8. VOACAP describe el promedio mensual: un día concreto puede
+ir mucho mejor o peor.</em></p>
+<h3>NVIS y contactos regionales (80 y 40 m)</h3>
+<p>Combinando Roquetes (Ebro), Dourbes y llevándolas a la latitud y la hora local de Vigo
+(El Arenosillo sola, 5° más al sur, resulta algo optimista), la <strong>foF2 mediana estimada en Vigo fue de
+4,0 MHz</strong> la
+semana pasada: de 3,1 MHz de madrugada a 8,1 MHz hacia las
+11 UTC. El pico de la
+capa F2 estuvo de mediana a 261 km.</p>
+<p><img alt="foF2 por hora" src="fof2_arenosillo.png" /></p>
+<table>
+<thead>
+<tr>
+<th>Trayecto</th>
+<th style="text-align: right;">sec φ</th>
+<th>80 m abierta</th>
+<th>40 m abierta</th>
+<th>MUF (mín.–máx.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NVIS (Galicia, &lt; 200 km)</td>
+<td style="text-align: right;">1,00</td>
+<td>07–19 UTC</td>
+<td>11–13 UTC</td>
+<td>3,1–8,1 MHz</td>
+</tr>
+<tr>
+<td>Vigo – Madrid (~460 km)</td>
+<td style="text-align: right;">1,32</td>
+<td>00–22 UTC</td>
+<td>08–17 UTC</td>
+<td>3,9–11,5 MHz</td>
+</tr>
+<tr>
+<td>Vigo – Barcelona (~900 km)</td>
+<td style="text-align: right;">1,91</td>
+<td>20–10 UTC · <em>absorción: 10–20 UTC</em></td>
+<td>07–19 UTC</td>
+<td>5,3–17,2 MHz</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A 3 000 km</strong> (un salto de F2, p. ej. Canarias–Escandinavia): la <strong>MUF(3000)F2 medida</strong> fue de
+9,3 a 28,9 MHz (máxima hacia las 11 UTC).
+20m: 08–18 UTC · 17m: 08–18 UTC · 15m: 09–17 UTC · 12m: 10–13, 15–16 UTC · 10m: cerrada.</p>
+<blockquote>
+<p><strong>¿Por qué importa foF2?</strong> Es la frecuencia más alta que la capa F2 devuelve a tierra cuando
+la señal sube en vertical. En NVIS (<em>Near Vertical Incidence Skywave</em>, antenas bajas que radian
+hacia arriba) solo rebotan las frecuencias <strong>por debajo de foF2</strong>: si foF2 cae por debajo de
+7,1 MHz, los 40 m «saltan» Galicia y hay que bajar a 80 m. Para trayectos más largos la señal
+llega inclinada y la capa aguanta más: la MUF de un salto es aproximadamente
+<strong>foF2 · sec(φ)</strong>, donde φ es el ángulo de incidencia en la ionosfera, calculado con la altura
+real del pico (hmF2) que mide la ionosonda. Para 3 000 km usamos directamente la MUF(3000)F2 que
+publica la digisonda, que ya tiene en cuenta la curvatura de la Tierra.</p>
+<p><strong>¿Y por abajo?</strong> La capa D absorbe las frecuencias bajas de día. La <strong>fmin</strong> (frecuencia más
+baja del ionograma) sube a mediodía por esa absorción: la usamos para estimar la LUF
+(≈ fmin · √sec φ en la capa D). Una banda está «abierta» si la MUF la supera con un 10 % de
+margen y la LUF queda por debajo; «absorción» son las horas en que la MUF la deja pasar pero la
+capa D la cierra.</p>
+</blockquote>
+<h3>Línea gris</h3>
+<p>El jue 10/12, en Vigo amanece a las <strong>07:52 UTC</strong> y anochece a las <strong>17:02 UTC</strong>.
+Durante el crepúsculo la absorción de la capa D desaparece antes de que se deshaga la capa F: es
+el momento de buscar DX en 160, 80 y 40 m a lo largo del terminador.</p>
+<table>
+<thead>
+<tr>
+<th>Destino</th>
+<th>Orto DX</th>
+<th>Ocaso DX</th>
+<th>Terminador común (±45 min)</th>
+<th>Noche en los dos extremos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Norteamérica este (Nueva York)</td>
+<td>12:09</td>
+<td>21:28</td>
+<td>—</td>
+<td>21:28–07:52</td>
+</tr>
+<tr>
+<td>Caribe (Santo Domingo)</td>
+<td>11:01</td>
+<td>22:03</td>
+<td>—</td>
+<td>22:03–07:52</td>
+</tr>
+<tr>
+<td>Sudamérica (Buenos Aires)</td>
+<td>08:33</td>
+<td>22:59</td>
+<td>07:48–08:37 UTC (orto Vigo / orto DX)</td>
+<td>22:58–07:52</td>
+</tr>
+<tr>
+<td>Japón (Tokio)</td>
+<td>21:39</td>
+<td>07:27</td>
+<td>07:07–08:12 UTC (orto Vigo / ocaso DX)</td>
+<td>17:02–21:40</td>
+</tr>
+<tr>
+<td>Oceanía (Sídney)</td>
+<td>18:37</td>
+<td>08:58</td>
+<td>08:13–08:37 UTC (orto Vigo / ocaso DX)</td>
+<td>17:02–18:37</td>
+</tr>
+<tr>
+<td>Sudáfrica (Johannesburgo)</td>
+<td>03:08</td>
+<td>16:52</td>
+<td>16:17–17:37 UTC (ocaso Vigo / ocaso DX)</td>
+<td>17:02–03:08</td>
+</tr>
+</tbody>
+</table>
+<p><em>El «terminador común» es la línea gris propiamente dicha (amanecer o anochecer a la vez en los dos
+extremos). La «noche en los dos extremos» es la ventana para 160 y 80 m, y a menudo para 40 m.</em></p>
+<h2>4. Agenda y efemérides</h2>
+<h3>Concursos del fin de semana</h3>
+<table>
+<thead>
+<tr>
+<th>Concurso</th>
+<th>Empieza (UTC)</th>
+<th>Termina (UTC)</th>
+<th style="text-align: right;">Horas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.contestcalendar.com/weeklycontdetails.php?ref=003hdwix">K1USN Slow Speed Test</a></td>
+<td>vie 11/12 20:00</td>
+<td>vie 11/12 21:00</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td><a href="https://www.contestcalendar.com/weeklycontdetails.php?ref=003h4w2v">ARRL 10-Meter Contest</a></td>
+<td>sáb 12/12 00:00</td>
+<td>lun 14/12 00:00</td>
+<td style="text-align: right;">48</td>
+</tr>
+<tr>
+<td><a href="https://www.contestcalendar.com/weeklycontdetails.php?ref=003geyri">PODXS 070 Club Triple Play Low Band Sprint</a></td>
+<td>sáb 12/12 00:00</td>
+<td>lun 14/12 23:59</td>
+<td style="text-align: right;">72</td>
+</tr>
+<tr>
+<td><a href="https://www.contestcalendar.com/weeklycontdetails.php?ref=003h7wfx">TRC Digi Contest</a></td>
+<td>sáb 12/12 06:00</td>
+<td>dom 13/12 18:00</td>
+<td style="text-align: right;">36</td>
+</tr>
+<tr>
+<td><a href="https://www.contestcalendar.com/weeklycontdetails.php?ref=003h2bnw">SKCC Weekend Sprintathon</a></td>
+<td>sáb 12/12 12:00</td>
+<td>lun 14/12 00:00</td>
+<td style="text-align: right;">36</td>
+</tr>
+<tr>
+<td><a href="https://www.contestcalendar.com/weeklycontdetails.php?ref=003h4oqm">ARI 40/80 Contest</a></td>
+<td>sáb 12/12 13:00</td>
+<td>dom 13/12 12:59</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td><a href="https://www.contestcalendar.com/weeklycontdetails.php?ref=003h6e3k">International Naval Contest</a></td>
+<td>sáb 12/12 16:00</td>
+<td>dom 13/12 15:59</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td><a href="https://www.contestcalendar.com/weeklycontdetails.php?ref=003h8bja">QRP ARCI Holiday Homebrew Sprint</a></td>
+<td>dom 13/12 20:00</td>
+<td>dom 13/12 23:00</td>
+<td style="text-align: right;">3</td>
+</tr>
+</tbody>
+</table>
+<h3>Lluvias de meteoros (meteor scatter en 6 m y 2 m)</h3>
+<ul>
+<li><strong>Gemínidas</strong> — máximo lun 14/12 (dentro de 7 días), THZ ≈ 150 · la más intensa del año · <em>activa esta semana</em>.</li>
+<li><strong>Úrsidas</strong> — máximo mar 22/12 (dentro de 15 días), THZ ≈ 10.</li>
+<li><strong>Cuadrántidas</strong> — máximo dom 3/1 (dentro de 27 días), THZ ≈ 110 · máximo corto (~6 h).</li>
+</ul>
+<p><em>Consejo: el meteor scatter funciona mejor al amanecer local, cuando la Tierra «barre» los
+meteoros de frente. Modos: MSK144 (6 m/2 m) con WSJT-X.</em></p>
+<h3>Pases de satélites desde Vigo</h3>
+<p>Los mejores pases (elevación máxima ≥ 30°) de cada satélite:</p>
+<table>
+<thead>
+<tr>
+<th>Satélite</th>
+<th>Día</th>
+<th>AOS (UTC)</th>
+<th>LOS (UTC)</th>
+<th>Hora local</th>
+<th style="text-align: right;">Elev. máx.</th>
+<th style="text-align: right;">Min</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FO-29</td>
+<td>lun 7/12</td>
+<td>05:52</td>
+<td>06:08</td>
+<td>06:52</td>
+<td style="text-align: right;">83°</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>AO-7</td>
+<td>lun 7/12</td>
+<td>18:30</td>
+<td>18:52</td>
+<td>19:30</td>
+<td style="text-align: right;">81°</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr>
+<td>FO-29</td>
+<td>lun 7/12</td>
+<td>18:44</td>
+<td>19:04</td>
+<td>19:44</td>
+<td style="text-align: right;">75°</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>RS-44</td>
+<td>lun 7/12</td>
+<td>21:35</td>
+<td>21:55</td>
+<td>22:35</td>
+<td style="text-align: right;">76°</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>AO-123</td>
+<td>lun 7/12</td>
+<td>21:39</td>
+<td>21:49</td>
+<td>22:39</td>
+<td style="text-align: right;">74°</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>ISS</td>
+<td>mar 8/12</td>
+<td>08:44</td>
+<td>08:55</td>
+<td>09:44</td>
+<td style="text-align: right;">73°</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>SO-50</td>
+<td>mar 8/12</td>
+<td>17:20</td>
+<td>17:34</td>
+<td>18:20</td>
+<td style="text-align: right;">67°</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr>
+<td>FO-29</td>
+<td>mié 9/12</td>
+<td>05:47</td>
+<td>06:03</td>
+<td>06:47</td>
+<td style="text-align: right;">76°</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>RS-44</td>
+<td>mié 9/12</td>
+<td>10:38</td>
+<td>10:58</td>
+<td>11:38</td>
+<td style="text-align: right;">83°</td>
+<td style="text-align: right;">21</td>
+</tr>
+<tr>
+<td>AO-27</td>
+<td>mié 9/12</td>
+<td>10:59</td>
+<td>11:14</td>
+<td>11:59</td>
+<td style="text-align: right;">75°</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>ISS</td>
+<td>mié 9/12</td>
+<td>14:25</td>
+<td>14:36</td>
+<td>15:25</td>
+<td style="text-align: right;">83°</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>AO-7</td>
+<td>mié 9/12</td>
+<td>18:22</td>
+<td>18:45</td>
+<td>19:22</td>
+<td style="text-align: right;">88°</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr>
+<td>SO-50</td>
+<td>vie 11/12</td>
+<td>16:31</td>
+<td>16:45</td>
+<td>17:31</td>
+<td style="text-align: right;">67°</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr>
+<td>AO-7</td>
+<td>vie 11/12</td>
+<td>18:15</td>
+<td>18:38</td>
+<td>19:15</td>
+<td style="text-align: right;">85°</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr>
+<td>RS-44</td>
+<td>vie 11/12</td>
+<td>21:17</td>
+<td>21:37</td>
+<td>22:17</td>
+<td style="text-align: right;">85°</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>AO-123</td>
+<td>sáb 12/12</td>
+<td>08:58</td>
+<td>09:08</td>
+<td>09:58</td>
+<td style="text-align: right;">75°</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>AO-27</td>
+<td>sáb 12/12</td>
+<td>11:08</td>
+<td>11:24</td>
+<td>12:08</td>
+<td style="text-align: right;">90°</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>AO-123</td>
+<td>sáb 12/12</td>
+<td>21:51</td>
+<td>22:02</td>
+<td>22:51</td>
+<td style="text-align: right;">72°</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>SO-50</td>
+<td>dom 13/12</td>
+<td>01:17</td>
+<td>01:30</td>
+<td>02:17</td>
+<td style="text-align: right;">64°</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr>
+<td>ISS</td>
+<td>dom 13/12</td>
+<td>12:49</td>
+<td>13:00</td>
+<td>13:49</td>
+<td style="text-align: right;">88°</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr>
+<td>AO-27</td>
+<td>dom 13/12</td>
+<td>21:57</td>
+<td>22:12</td>
+<td>22:57</td>
+<td style="text-align: right;">76°</td>
+<td style="text-align: right;">15</td>
+</tr>
+</tbody>
+</table>
+<h2>5. Comentario del club</h2>
+<!-- COMENTARIO -->
+<blockquote>
+<p>PENDIENTE: un socio debe escribir aquí su comentario (qué trabajó, qué oyó, qué recomienda
+para la semana). <strong>El informe no se publica sin este párrafo.</strong></p>
+</blockquote>
+<!-- /COMENTARIO -->
+
+<hr />
+<h3>Fuentes</h3>
+<ul>
+<li>NOAA SWPC — índices solares y geomagnéticos diarios, flujo de rayos X y fulguraciones de GOES, previsión a 3 y 27 días y previsión del ciclo solar (https://www.swpc.noaa.gov/)</li>
+<li>NRC Canada / DRAO Penticton — histórico diario del flujo F10.7 (https://www.spaceweather.gc.ca/)</li>
+<li>WSPRnet vía wspr.live (https://wspr.live/)</li>
+<li>Reverse Beacon Network (https://www.reversebeacon.net/)</li>
+<li>GIRO / DIDBase, Lowell GIRO Data Center (https://giro.uml.edu/), datos CC-BY-NC-SA 4.0 de las digisondas de Roquetes (Observatori de l'Ebre), Dourbes (RMI Bélgica)</li>
+<li>VOACAP (voacapl, port para Linux de J. Watson; https://github.com/jawatson/voacapl)</li>
+<li>WA7BNM Contest Calendar (https://www.contestcalendar.com/)</li>
+<li>International Meteor Organization — calendario de lluvias (https://www.imo.net/)</li>
+<li>CelesTrak — TLE de satélites de radioaficionado (https://celestrak.org/)</li>
+<li>Cálculos propios: SSN efectivo, distancias de círculo máximo, MUF por ley de la secante y
+  orto/ocaso (algoritmo de NOAA).</li>
+</ul>
+<p><sub>Borrador generado automáticamente el 2026-12-07 19:49 UTC por el script del radioclub
+EA1RKV. Las secciones sin datos indican que la fuente no respondió esta semana.</sub></p></body></html>
